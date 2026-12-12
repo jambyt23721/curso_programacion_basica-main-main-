@@ -30,7 +30,7 @@ int main() {
     }
 
     if (encontrados == 0) {
-        std::cout << "No se encontraron numeros perfectos en el rango indicado." << std::endl;
+        std::cout << "no se encontraron numeros perfectos en el rango indicado." << std::endl;
     }
 
     return 0;

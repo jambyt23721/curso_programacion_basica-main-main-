@@ -1,5 +1,3 @@
-// Ejercicio 13: Simulador de cajero automatico
-
 #include <iostream>
 #include <iomanip>
 

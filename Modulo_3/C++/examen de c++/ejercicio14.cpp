@@ -1,5 +1,3 @@
-// Ejercicio 14: Estadisticas basicas sin arreglos
-
 #include <iostream>
 #include <iomanip>
 

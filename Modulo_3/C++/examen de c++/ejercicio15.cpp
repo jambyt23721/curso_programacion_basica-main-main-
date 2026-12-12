@@ -1,5 +1,3 @@
-// Ejercicio 15: Maximo Comun Divisor y Minimo Comun Multiplo
-
 #include <iostream>
 
 int main() {

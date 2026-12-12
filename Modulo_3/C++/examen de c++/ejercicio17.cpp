@@ -1,5 +1,3 @@
-// Ejercicio 17: Conversor de decimal a binario con aritmetica entera
-
 #include <iostream>
 
 int main() {

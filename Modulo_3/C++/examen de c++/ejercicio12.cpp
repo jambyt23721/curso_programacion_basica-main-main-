@@ -1,5 +1,3 @@
-// Ejercicio 12: Calculo de factorial controlado
-
 #include <iostream>
 
 int main() {

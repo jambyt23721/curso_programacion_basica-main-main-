@@ -1,5 +1,3 @@
-// Ejercicio 11: Serie de Fibonacci con filtro de paridad
-
 #include <iostream>
 
 int main() {

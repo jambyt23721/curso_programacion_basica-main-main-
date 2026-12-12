@@ -1,5 +1,3 @@
-// Ejercicio 16: Buscador de numeros perfectos en un rango
-
 #include <iostream>
 
 int main() {

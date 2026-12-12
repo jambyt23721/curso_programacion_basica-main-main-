@@ -1,5 +1,3 @@
-// Ejercicio 19: Piramide numerica simetrica
-
 #include <iostream>
 
 int main() {

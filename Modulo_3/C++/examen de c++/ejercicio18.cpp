@@ -1,5 +1,3 @@
-// Ejercicio 18: Secuencia de la conjetura de Collatz
-
 #include <iostream>
 
 int main() {

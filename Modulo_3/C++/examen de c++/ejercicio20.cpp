@@ -1,5 +1,3 @@
-// Ejercicio 20: Sistema de facturacion por tramos para multiples clientes
-
 #include <iostream>
 #include <iomanip>
 

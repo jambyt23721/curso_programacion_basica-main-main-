@@ -3,11 +3,11 @@
 int main() {
     int numero;
 
-    std::cout << "Ingrese un numero entero entre 0 y 1023: ";
+    std::cout << "ingrese un numero entero entre 0 y 1023: ";
     std::cin >> numero;
 
     while (numero < 0 || numero > 1023) {
-        std::cout << "Fuera de rango. Ingrese un numero entre 0 y 1023: ";
+        std::cout << "fuera de rango. Ingrese un numero entre 0 y 1023: ";
         std::cin >> numero;
     }
 

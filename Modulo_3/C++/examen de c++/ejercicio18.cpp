@@ -3,18 +3,18 @@
 int main() {
     long long n;
 
-    std::cout << "Ingrese un numero entero positivo (n > 0): ";
+    std::cout << "ingrese un numero entero positivo (n > 0): ";
     std::cin >> n;
 
     while (n <= 0) {
-        std::cout << "Valor invalido. Ingrese un entero positivo (n > 0): ";
+        std::cout << "valor invalido. Ingrese un entero positivo (n > 0): ";
         std::cin >> n;
     }
 
     long long maximo = n;
     int pasos = 0;
 
-    std::cout << "Secuencia de Collatz: " << n;
+    std::cout << "serie de Collatz: " << n;
 
     while (n != 1) {
         if (n % 2 == 0) {

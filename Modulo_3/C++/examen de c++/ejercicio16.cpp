@@ -3,16 +3,16 @@
 int main() {
     int n;
 
-    std::cout << "Ingrese un entero positivo N (N > 1): ";
+    std::cout << "ingrese un entero positivo N (N > 1): ";
     std::cin >> n;
 
     while (n <= 1) {
-        std::cout << "Valor invalido. Ingrese un entero mayor a 1: ";
+        std::cout << "valor invalido. Ingrese un entero mayor a 1: ";
         std::cin >> n;
     }
 
     int encontrados = 0;
-    std::cout << "Numeros perfectos entre 1 y " << n << ":" << std::endl;
+    std::cout << "numeros perfectos entre 1 y " << n << ":" << std::endl;
 
     for (int candidato = 1; candidato <= n; candidato++) {
         int sumaDivisores = 0;

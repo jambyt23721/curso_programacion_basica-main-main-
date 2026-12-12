@@ -3,11 +3,11 @@
 int main() {
     int h;
 
-    std::cout << "Ingrese la altura de la piramide (entre 1 y 9): ";
+    std::cout << "ingrese la altura de la piramide (entre 1 y 9): ";
     std::cin >> h;
 
     while (h < 1 || h > 9) {
-        std::cout << "Fuera de rango. Ingrese una altura entre 1 y 9: ";
+        std::cout << "fuera de rango. Ingrese una altura entre 1 y 9: ";
         std::cin >> h;
     }
 

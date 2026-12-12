@@ -3,11 +3,11 @@
 int main() {
     int n;
 
-    std::cout << "Ingrese la cantidad de terminos N (N >= 1): ";
+    std::cout << "ingrese la cantidad de terminos N (N >= 1): ";
     std::cin >> n;
 
     while (n < 1) {
-        std::cout << "Valor invalido. Ingrese un entero positivo (N >= 1): ";
+        std::cout << "valor invalido. Ingrese un entero positivo (N >= 1): ";
         std::cin >> n;
     }
 
@@ -15,7 +15,7 @@ int main() {
     unsigned long long anterior2 = 1;
     unsigned long long sumaPares = 0;
 
-    std::cout << "Serie de Fibonacci (" << n << " terminos): ";
+    std::cout << "serie de Fibonacci (" << n << " terminos): ";
 
     for (int i = 1; i <= n; i++) {
         unsigned long long actual = anterior1;
@@ -35,7 +35,7 @@ int main() {
     }
 
     std::cout << std::endl;
-    std::cout << "Suma exclusiva de los terminos pares: " << sumaPares << std::endl;
+    std::cout << "suma exclusiva de los terminos pares: " << sumaPares << std::endl;
 
     return 0;
 }

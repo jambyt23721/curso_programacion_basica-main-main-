@@ -3,17 +3,17 @@
 int main() {
     long long a, b;
 
-    std::cout << "Ingrese el primer entero positivo (a > 0): ";
+    std::cout << "ingrese el primer entero positivo (a > 0): ";
     std::cin >> a;
     while (a <= 0) {
-        std::cout << "Valor invalido. Ingrese un entero positivo para a: ";
+        std::cout << "valor invalido. Ingrese un entero positivo para a: ";
         std::cin >> a;
     }
 
-    std::cout << "Ingrese el segundo entero positivo (b > 0): ";
+    std::cout << "ingrese el segundo entero positivo (b > 0): ";
     std::cin >> b;
     while (b <= 0) {
-        std::cout << "Valor invalido. Ingrese un entero positivo para b: ";
+        std::cout << "valor invalido. Ingrese un entero positivo para b: ";
         std::cin >> b;
     }
 

@@ -10,8 +10,8 @@ int main() {
     std::cout << "Double: " << numeroDecimalLargo << std::endl;
 
     // Tipo float: para números con decimales de menor precisión.
-    float numeroDecimalCorto = 9.81f; // La 'f' final es buena práctica para literales float.
-    std::cout << "Float: " << numeroDecimalCorto << std::endl;
+    float numerodecimal = 9.81f; 
+    std::cout << "Mi saldo es de: " << numerodecimal << std::endl;
 
     // Tipo char: para un solo carácter. Se usan comillas simples ''.
     char letra = 'A';

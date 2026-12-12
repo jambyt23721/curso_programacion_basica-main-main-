@@ -3,7 +3,7 @@
 int main() {
     int n;
 
-    std::cout << "Ingrese un numero entero entre 0 y 20: ";
+    std::cout << "ingrese un numero entero entre 0 y 20: ";
     std::cin >> n;
 
     while (n < 0 || n > 20) {
